@@ -1,16 +1,31 @@
-## Hi there 👋
+# Thọ Nguyễn (Zero)
 
-<!--
-**NumberZeros/NumberZeros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+R&D leader and founder of [giamsoc.com](https://giamsoc.com). I build AI agents, data platforms and products on Solana, and work on GEO & AEO.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [giamsoc.com](https://giamsoc.com): cosmetics price comparison across retailers, with price history and the Hana AI skincare assistant
+- [Pulse Social](https://pulsesol.xyz): open-source creator platform on Solana
+
+## Code
+
+- [pluse-social-fi-fe](https://github.com/NumberZeros/pluse-social-fi-fe): Pulse Social frontend, a creator platform on Solana
+- [social-fi-contract](https://github.com/NumberZeros/social-fi-contract): decentralized social network protocol on Solana with a built-in creator economy
+- [ai-football-rag](https://github.com/NumberZeros/ai-football-rag): AI pre-match analysis for football commentators and analysts
+- [cross-chain-cirle](https://github.com/NumberZeros/cross-chain-cirle): cross-chain USDC transfers with Circle CCTP
+
+## Writing about
+
+AI agents, GEO & AEO, data platforms and Web3.
+
+
+
+
+
+
+
+
+
+
+
+
